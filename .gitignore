@@ -1,0 +1,14 @@
+*.so
+*.moc
+*.o
+*.log
+*.zip
+*.tar.gz
+/test_pacing
+/test_protocol
+/lab/test_*
+!/lab/test_*.cpp
+/lab/benchmark
+/lab/benchmark-results*
+__pycache__/
+.vscode/
